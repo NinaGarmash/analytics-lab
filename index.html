@@ -23,9 +23,13 @@
     <button id="contactBtn">Contact Me</button>
 
     <script>
-        document.getElementById("contactBtn").addEventListener("click", function() {
-            alert("Contact button clicked!");
+    document.getElementById("contactBtn").addEventListener("click", function() {
+        gtag('event', 'contact_click', {
+            'event_category': 'engagement',
+            'event_label': 'contact_button'
         });
+        alert("Contact button clicked!");
+    });
     </script>
 </body>
 </html>
